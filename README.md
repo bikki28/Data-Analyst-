@@ -1,51 +1,15 @@
+# 💫 About Me:
+<br>## 🧰 My Tech Stack<br><br>![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)<br>![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)<br>![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)<br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<br><br><br>## 📊 GitHub Statistics<br><br>![Vishnu's GitHub stats](https://github-readme-stats.vercel.app/api?username=bikki28&show_icons=true&theme=tokyonight)<br><br>![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bikki28&layout=compact&theme=tokyonight)<br><br><br>## 👀 Profile Visitors<br><br>![Profile Views](https://komarev.com/ghpvc/?username=bikki28&color=blue)<br>
 
-# Hi 👋, I'm Bikki Vishnu Vardhan
 
-### Aspiring Data Analyst | B.Tech CSE Graduate
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bikkivishnuvardhan1@gmail.com) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=bikki28!&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=bikki28!&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=bikki28!&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-Welcome to my GitHub profile!
+---
+[![](https://komarev.com/ghpvc/?username=bikki28!&icon=0&color=0)](https://visitcount.itsvg.in)
 
-I'm an aspiring Data Analyst interested in transforming raw data into meaningful insights and supporting business decisions through data analysis and visualization.
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Graduate in Computer Science and Engineering
-- 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Learning Excel, SQL Server and Power BI
-- 🔍 Interested in Data Cleaning, EDA and Data Visualization
-- 🚀 Building practical data analytics projects
-
-## 🛠️ Technical Skills
-
-| Category | Skills |
-|---|---|
-| Data Analytics | Data Cleaning, EDA, Data Visualization |
-| Excel | Formulas, Pivot Tables, Charts |
-| SQL | SQL Server, Joins, Subqueries, Aggregations |
-| Power BI | Power Query, Data Modeling, DAX |
-| Tools | SSMS, Power BI Desktop, Excel |
-
-## 📂 My Projects
-
-### 1. Retail Sales Analysis
-**Tools:** Microsoft Excel, SQL Server, Power BI
-
-- Analyzing sales and profit performance.
-- Exploring product and regional trends.
-- Creating interactive dashboards.
-
-### 2. HR Analytics Dashboard
-**Tools:** Microsoft Excel, SQL Server, Power BI
-
-- Analyzing employee data.
-- Exploring department-wise headcount and attrition.
-- Creating workforce analytics dashboards.
-
-## 🎯 Career Objective
-
-To start my career as a Data Analyst and apply my analytical and technical skills to solve real-world business problems.
-
-## 📫 Connect With Me
-
-- Email: bikkivishnuvardhan1@gmail.com
-- GitHub: https://github.com/bikki28
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
